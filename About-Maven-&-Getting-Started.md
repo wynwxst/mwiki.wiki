@@ -18,6 +18,8 @@ Static typing is where a container has a label, only apples can be put or only o
 
 # Getting Started
 // add init later on when Maven is finalized
+
+
 Every Maven (.mvn) file requires you to declare the typing either in `Solution.mvn` (which affects the project settings) or within the file itself, let's look at a quick Hello World example with examples of typing:
 
 
@@ -26,6 +28,16 @@ Every Maven (.mvn) file requires you to declare the typing either in `Solution.m
 ```maven
 #ruleset(typing="dynamic") // #ruleset(typing="yourtyping") the only supported typings are 'static' or 'dynamic'
 // the ruleset declaration can be anywhere.
+
+// by the way, see how I'm putting '//' before every line that doesn't look like code? 
+
+// '//' is a comment where you can put literally anything until the end of the line
+
+// For example
+
+// My comment is very 
+long 
+//^ This would produce an error as it is not within one line
 
 // Unlike most low level languages, maven does not have the concept of an entry point, anywhere and everywhere is your code!
 
