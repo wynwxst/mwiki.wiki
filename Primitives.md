@@ -27,3 +27,6 @@ In this section, you will find most primitives prefixed with an 'i' or a 'u', th
 ### So which Int should I pick?
 Unless you are in a situation where you specifically need to think about int size, use Maven's default integers (i32)!
 
+### String/Character Primitives
+... do after classes
+
